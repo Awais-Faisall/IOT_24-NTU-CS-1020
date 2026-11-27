@@ -10,6 +10,7 @@ void setup() {
 
     delay(1000);
 
+    //awais
 }
 
 void loop() {
