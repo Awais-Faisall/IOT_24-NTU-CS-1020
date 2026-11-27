@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../IOT Homework-2/Task2_pwm_OLED"
+		},
+		{
+			"name": "WEEK-8-DAC",
+			"path": "../WEEK-8-DAC"
+		},
+		{
+			"name": "Week-9.1 wifi-scan",
+			"path": "../Week-9.1 wifi-scan"
+		}
+	],
+	"settings": {}
+}
